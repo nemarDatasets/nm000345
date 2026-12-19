@@ -20,6 +20,9 @@
 			"1": "Sensory-event, Experimental-stimulus, Visual-presentation, (Label/intensity_1)"
 		}
 	},
+	"trial_id": {
+		"Description": "Additional metadata stored in raw.annotations.extras."
+	},
 	"Description": "Event annotations for cvep task (0, 1).",
 	"StimulusPresentation": {
 		"screen": "Dell P2419HC, 1920 \u00d7 1080 pixels, 265 cd/m2, 60 Hz"
